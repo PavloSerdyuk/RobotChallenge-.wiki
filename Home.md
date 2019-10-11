@@ -10,6 +10,9 @@ More details (in Ukrainian) are here https://drive.google.com/drive/folders/0Bz9
 
 Also there is youtube video, explaining some basic topics:
 
-How to start in 5 mins https://www.youtube.com/watch?v=YhyP11Wk7MI&t=117s
-How to test your algorithm with Unit tests: https://www.youtube.com/watch?v=somR5HyrpAY
-Events how to use them in game: https://www.youtube.com/watch?v=wGxnrDI2Z0Q
+1) How to start in 5 mins 
+https://www.youtube.com/watch?v=YhyP11Wk7MI&t=117s
+2) How to test your algorithm with Unit tests: 
+https://www.youtube.com/watch?v=somR5HyrpAY
+3)Events how to use them in game: 
+https://www.youtube.com/watch?v=wGxnrDI2Z0Q
